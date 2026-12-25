@@ -3,6 +3,8 @@ using Unity.Burst.CompilerServices;
 using MaxMath;
 using MaxMath.CompilerServices;
 
+using UInt128 = MaxMath.UInt128;
+
 namespace BitCollections
 {
     internal readonly struct __UInt256__

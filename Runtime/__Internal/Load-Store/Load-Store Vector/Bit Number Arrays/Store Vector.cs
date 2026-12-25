@@ -1,14 +1,17 @@
 using System.Runtime.CompilerServices;
 using Unity.Burst.CompilerServices;
 using Unity.Collections;
+using Unity.Burst.Intrinsics;
 using MaxMath;
 using MaxMath.CompilerServices;
+using MaxMath.Intrinsics;
 using DevTools;
 
 using static Unity.Burst.Intrinsics.X86;
 using static MaxMath.math;
-using Unity.Burst.Intrinsics;
-using MaxMath.Intrinsics;
+
+using UInt128 = MaxMath.UInt128;
+using Int128 = MaxMath.Int128;
 
 namespace BitCollections
 {

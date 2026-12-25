@@ -1,8 +1,10 @@
 using System.Runtime.CompilerServices;
 using System.Collections.Generic;
 using Unity.Collections;
-using MaxMath;
 using DevTools;
+
+using UInt128 = MaxMath.UInt128;
+using Int128 = MaxMath.Int128;
 
 namespace BitCollections
 {

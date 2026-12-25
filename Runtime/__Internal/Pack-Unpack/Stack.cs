@@ -3,10 +3,12 @@ using DevTools;
 using MaxMath;
 using MaxMath.CompilerServices;
 using MaxMath.Intrinsics;
+using Unity.Burst.Intrinsics;
 
 using static Unity.Burst.Intrinsics.X86;
 using static MaxMath.math;
-using Unity.Burst.Intrinsics;
+
+using UInt128 = MaxMath.UInt128;
 
 namespace BitCollections
 {
