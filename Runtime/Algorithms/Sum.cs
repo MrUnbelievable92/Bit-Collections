@@ -31,37 +31,9 @@ namespace BitCollections
                     return Avx2.mm256_sad_epu8(vec, default);
                 }
             }
-            else if (BurstArchitecture.IsSIMDSupported)
-            {
-                if (default(T).IsSigned)
-                {
-                    v128 NORMALIZE = Xse.set1_epi8(1 << 7);
-                    v128 sumlo = Xse.sad_epu8(Xse.xor_si128(vec.v16_0,  NORMALIZE), Xse.setzero_si128());
-                    v128 sumhi = Xse.sad_epu8(Xse.xor_si128(vec.v16_16, NORMALIZE), Xse.setzero_si128());
-                    
-                    ulong2 lo = Xse.add_epi64(sumlo, Xse.set1_epi64x(8 * -128));
-                    ulong2 hi = Xse.add_epi64(sumhi, Xse.set1_epi64x(8 * -128));
-
-                    return new ulong4(lo, hi);
-                }
-                else
-                {
-                    ulong2 lo = Xse.sad_epu8(vec.v16_0,  default);
-                    ulong2 hi = Xse.sad_epu8(vec.v16_16, default);
-
-                    return new ulong4(lo, hi);
-                }
-            }
             else
             {
-                if (default(T).IsSigned)
-                {
-                    return (ulong4)((sbyte32)vec).v4_0 + (ulong4)((sbyte32)vec).v4_4 + (ulong4)((sbyte32)vec).v4_8 + (ulong4)((sbyte32)vec).v4_12 + (ulong4)((sbyte32)vec).v4_16 + (ulong4)((sbyte32)vec).v4_20 + (ulong4)((sbyte32)vec).v4_24 + (ulong4)((sbyte32)vec).v4_28;
-                }
-                else
-                {
-                    return (ulong4)vec.v4_0 + (ulong4)vec.v4_4 + (ulong4)vec.v4_8 + (ulong4)vec.v4_12 + (ulong4)vec.v4_16 + (ulong4)vec.v4_20 + (ulong4)vec.v4_24 + (ulong4)vec.v4_28;
-                }
+                return new ulong4(CSumBytes<T>(vec.v16_0), CSumBytes<T>(vec.v16_16));
             }
         }
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -122,7 +94,7 @@ Assert.IsWithinArrayBounds(startIndex + count - tobyte(count != 0), arrayLength)
                     
                     int valuesToCheckInFirstByte = min(count, 4 - innerIndex);
                     byte mask = bitmask8(default(T).Bits * (uint)valuesToCheckInFirstByte, default(T).Bits * (uint)innerIndex);
-                
+
                     read = new UInt2x4 { Bits = (byte)(read.Bits & mask) };
                     UInt4x4 cast = read;
                     result = cast.Bits + (cast.Bits >> (2 * 4));

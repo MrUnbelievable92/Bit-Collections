@@ -36,7 +36,7 @@ namespace BitCollections.Tests
 
         internal static void ForEachBitInt(Action<Random64> test, byte maxBits = 63, bool unsigned = true, bool signed = true)
         {
-            Random64 rng = Random64.New;
+            Random64 rng = MaxMath.Random64.New;
 
             for (int bits = 1; bits <= maxBits; bits++)
             {
@@ -95,7 +95,7 @@ namespace BitCollections.Tests
 
         internal static void ForEachBitInt(Action<Random64> test, byte maxBits = 63, bool unsigned = true, bool signed = true)
         {
-            Random64 rng = Random64.New;
+            Random64 rng = MaxMath.Random64.New;
 
             for (int bits = 1; bits <= maxBits; bits++)
             {

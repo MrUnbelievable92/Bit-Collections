@@ -127,13 +127,13 @@ Assert.IsValidSubarray(index, new bit32().Length, values.Length);
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static implicit operator bool32(bit32 input)
         {
-            return bool32.FromBitmask((int)input.Bits);
+            return MaxMath.bool32.FromBitmask((int)input.Bits);
         }
 
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static implicit operator mask8x32(bit32 input)
         {
-            return mask8x32.FromBitmask((int)input.Bits);
+            return MaxMath.mask8x32.FromBitmask((int)input.Bits);
         }
 
 

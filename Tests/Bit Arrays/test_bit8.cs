@@ -10,7 +10,7 @@ namespace BitCollections.Tests
         internal static bit8 TestData_LHS => new bit8{ Bits = 0b1101_1010};
         internal static bit8 TestData_RHS => new bit8{ Bits = 0b1000_0110};
 
-        private static Random32 rng = Random32.New;
+        private static Random32 rng = MaxMath.Random32.New;
 
         private static bit8 Random => new bit8 { Bits = (byte)rng.NextInt(0, 256) };
         private static bool RandomBool => rng.NextBool();
