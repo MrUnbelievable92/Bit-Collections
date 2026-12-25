@@ -155,7 +155,7 @@ Assert.IsWithinArrayBounds(scalarIndex + 7, length);
 
             if (default(T).Bits == 8)
             {
-                *(bool8*)((bool*)basePtr + scalarIndex) = bool8.FromBitmask(value.Bits);
+                *(bool8*)((bool*)basePtr + scalarIndex) = MaxMath.bool8.FromBitmask(value.Bits);
             }
 
             if (default(T).Bits * 8 <= 64)
@@ -189,7 +189,7 @@ Assert.IsWithinArrayBounds(scalarIndex + 15, length);
             
             if (default(T).Bits == 8)
             {
-                *(bool16*)((bool*)basePtr + scalarIndex) = bool16.FromBitmask(value.Bits);
+                *(bool16*)((bool*)basePtr + scalarIndex) = MaxMath.bool16.FromBitmask(value.Bits);
             }
 
             if (default(T).Bits * 16 <= 64)
@@ -228,7 +228,7 @@ Assert.IsWithinArrayBounds(scalarIndex + 23, length);
             
             if (default(T).Bits == 8)
             {
-                bool32 result = bool32.FromBitmask(value.Bits);
+                bool32 result = MaxMath.bool32.FromBitmask(value.Bits);
 
                 *(bool16*)((bool*)basePtr + scalarIndex)     = result.v16_0;
                 *(bool8*)((bool*)basePtr + 16 + scalarIndex) = result.v8_16;
@@ -275,7 +275,7 @@ Assert.IsWithinArrayBounds(scalarIndex + 31, length);
             
             if (default(T).Bits == 8)
             {
-                *(bool32*)((bool*)basePtr + scalarIndex) = bool32.FromBitmask((int)value.Bits);
+                *(bool32*)((bool*)basePtr + scalarIndex) = MaxMath.bool32.FromBitmask((int)value.Bits);
             }
 
             if (default(T).Bits * 32 <= 64)
@@ -319,8 +319,8 @@ Assert.IsWithinArrayBounds(scalarIndex + 39, length);
             
             if (default(T).Bits == 8)
             {
-                bool32 resultLo = bool32.FromBitmask((int)value.Bits);
-                bool8 resultHi = bool8.FromBitmask((int)(value.Bits >> 32));
+                bool32 resultLo = MaxMath.bool32.FromBitmask((int)value.Bits);
+                bool8 resultHi = MaxMath.bool8.FromBitmask((int)(value.Bits >> 32));
 
                 *(bool32*)((bool*)basePtr + scalarIndex)     = resultLo;
                 *(bool8*)((bool*)basePtr + 32 + scalarIndex) = resultHi;
@@ -372,8 +372,8 @@ Assert.IsWithinArrayBounds(scalarIndex + 47, length);
             
             if (default(T).Bits == 8)
             {
-                bool32 resultLo = bool32.FromBitmask((int)value.Bits);
-                bool16 resultHi = bool16.FromBitmask((int)(value.Bits >> 32));
+                bool32 resultLo = MaxMath.bool32.FromBitmask((int)value.Bits);
+                bool16 resultHi = MaxMath.bool16.FromBitmask((int)(value.Bits >> 32));
 
                 *(bool32*)((bool*)basePtr + scalarIndex)      = resultLo;
                 *(bool16*)((bool*)basePtr + 32 + scalarIndex) = resultHi;
@@ -425,8 +425,8 @@ Assert.IsWithinArrayBounds(scalarIndex + 55, length);
             
             if (default(T).Bits == 8)
             {
-                bool32 resultLo = bool32.FromBitmask((int)value.Bits);
-                bool32 resultHi = bool32.FromBitmask((int)(value.Bits >> 32));
+                bool32 resultLo = MaxMath.bool32.FromBitmask((int)value.Bits);
+                bool32 resultHi = MaxMath.bool32.FromBitmask((int)(value.Bits >> 32));
 
                 *(bool32*)((bool*)basePtr + scalarIndex)      = resultLo;
                 *(bool16*)((bool*)basePtr + 32 + scalarIndex) = resultHi.v16_0;
@@ -479,8 +479,8 @@ Assert.IsWithinArrayBounds(scalarIndex + 63, length);
             
             if (default(T).Bits == 8)
             {
-                *(bool32*)((bool*)basePtr + scalarIndex)      = bool32.FromBitmask((int)value.Bits);
-                *(bool32*)((bool*)basePtr + 32 + scalarIndex) = bool32.FromBitmask((int)(value.Bits >> 32));
+                *(bool32*)((bool*)basePtr + scalarIndex)      = MaxMath.bool32.FromBitmask((int)value.Bits);
+                *(bool32*)((bool*)basePtr + 32 + scalarIndex) = MaxMath.bool32.FromBitmask((int)(value.Bits >> 32));
             }
 
             if (default(T).Bits * 64 <= 64)

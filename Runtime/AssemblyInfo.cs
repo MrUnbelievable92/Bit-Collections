@@ -10,7 +10,7 @@ using System.Runtime.CompilerServices;
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
 [assembly: AssemblyProduct("BitCollections")]
-[assembly: AssemblyCopyright("Copyright © 2020 - 2026 Maximilian Kalimon")]
+[assembly: AssemblyCopyright("Copyright © 2020 - 2027 Maximilian Kalimon")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 [assembly: InternalsVisibleTo("BitCollections.Tests")]
@@ -27,8 +27,8 @@ using System.Runtime.CompilerServices;
 //      Build Number
 //      Revision
 //
-[assembly: AssemblyVersion("2.0.2")]
-[assembly: AssemblyFileVersion("2.0.2")]
-[assembly: AssemblyInformationalVersion("2.0.2 Release")]
+[assembly: AssemblyVersion("2.0.3")]
+[assembly: AssemblyFileVersion("2.0.3")]
+[assembly: AssemblyInformationalVersion("2.0.3 Release")]
 
 [assembly: CompilationRelaxationsAttribute(CompilationRelaxations.NoStringInterning)]

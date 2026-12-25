@@ -10,7 +10,7 @@ namespace BitCollections.Tests
         internal static bit24 TestData_LHS => new bit24{ Bits = 0b1011_0001_1101_0010_0010_1011_1001_1110 };
         internal static bit24 TestData_RHS => new bit24{ Bits = 0b1101_0110_0001_1101_1011_0101_1101_1110 };
 
-        private static Random32 rng = Random32.New;
+        private static Random32 rng = MaxMath.Random32.New;
 
         private static bit24 Random => new bit24 { Bits = rng.NextUInt() };
         private static bool RandomBool => rng.NextBool();

@@ -85,25 +85,25 @@ Assert.IsValidSubarray(index, new bit8().Length, values.Length);
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static implicit operator bool8(bit8 input)
         {
-            return bool8.FromBitmask(input.Bits);
+            return MaxMath.bool8.FromBitmask(input.Bits);
         }
 
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static implicit operator mask8x8(bit8 input)
         {
-            return mask8x8.FromBitmask(input.Bits);
+            return MaxMath.mask8x8.FromBitmask(input.Bits);
         }
 
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static implicit operator mask16x8(bit8 input)
         {
-            return mask16x8.FromBitmask(input.Bits);
+            return MaxMath.mask16x8.FromBitmask(input.Bits);
         }
 
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static implicit operator mask32x8(bit8 input)
         {
-            return mask32x8.FromBitmask(input.Bits);
+            return MaxMath.mask32x8.FromBitmask(input.Bits);
         }
 
 

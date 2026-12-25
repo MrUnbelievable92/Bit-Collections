@@ -11,7 +11,7 @@ namespace BitCollections.Tests
         [Test]
         public static void GetSet()
         {
-            Random32 rng = Random32.New;
+            Random32 rng = MaxMath.Random32.New;
 
             for (int i = 0; i < 4; i++)
             {
@@ -43,7 +43,7 @@ namespace BitCollections.Tests
         [Test]
         public static void CountBits()
         {
-            Random32 rng = Random32.New;
+            Random32 rng = MaxMath.Random32.New;
 
             for (int i = 0; i < 4; i++)
             {
@@ -122,7 +122,7 @@ namespace BitCollections.Tests
         [Test]
         public static void ArraysEqual()
         {
-           Random32 rng = Random32.New;
+           Random32 rng = MaxMath.Random32.New;
 
             for (int i = 0; i < 50; i++)
             {
@@ -181,7 +181,7 @@ namespace BitCollections.Tests
         [Test]
         public static void FindString()
         {
-            Random32 rng = Random32.New;
+            Random32 rng = MaxMath.Random32.New;
 
             for (int i = 0; i < 512; i++)
             {
@@ -256,7 +256,7 @@ namespace BitCollections.Tests
         [Test]
         public static void FindStringBeginEnd()
         {
-            Random32 rng = Random32.New;
+            Random32 rng = MaxMath.Random32.New;
 
             for (int i = 0; i < 512; i++)
             {
