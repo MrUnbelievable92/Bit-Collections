@@ -17,6 +17,8 @@ using SIMDAlgorithms;
 
 using static MaxMath.math;
 
+using UInt128 = MaxMath.UInt128;
+
 namespace BitCollections
 {
     [NativeContainer]

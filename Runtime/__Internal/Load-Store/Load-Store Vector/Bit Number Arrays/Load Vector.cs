@@ -10,6 +10,8 @@ using SIMDAlgorithms;
 using static Unity.Burst.Intrinsics.X86;
 using static MaxMath.math;
 
+using UInt128 = MaxMath.UInt128;
+
 namespace BitCollections
 {
     unsafe internal static partial class LoadStore

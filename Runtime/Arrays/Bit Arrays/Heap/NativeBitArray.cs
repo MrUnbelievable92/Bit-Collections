@@ -599,7 +599,7 @@ Assert.IsValidSubarray(index, numBits, Length);
         #if ENABLE_UNITY_COLLECTIONS_CHECKS
             SafetyHelper.Dispose(ref m_Buffer, ref m_AllocatorLabel, ref m_Safety, ref m_DisposeSentinel);
         #else
-            SafetyHelper.Dispose(ref _ptr, m_AllocatorLabel);
+            SafetyHelper.Dispose(ref m_Buffer, m_AllocatorLabel);
         #endif
         }
 
@@ -609,7 +609,7 @@ Assert.IsValidSubarray(index, numBits, Length);
         #if ENABLE_UNITY_COLLECTIONS_CHECKS
             return SafetyHelper.Dispose(dependency, ref m_Buffer, ref m_AllocatorLabel, ref m_Safety, ref m_DisposeSentinel);
         #else
-            return SafetyHelper.Dispose(dependency, ref _ptr, m_AllocatorLabel);
+            return SafetyHelper.Dispose(dependency, ref m_Buffer, m_AllocatorLabel);
         #endif
         }
 
